@@ -1,2 +1,3 @@
-# OluGadgetTech
+# olu-gadget-tech
+
 We sell. 
