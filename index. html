@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover quality gadgets and accessories at OluGadgetTech.">
+  <title>OluGadgetTech | Upgrade Your Tech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Olu<span>Gadget</span>Tech</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">WELCOME TO OLUGADGETTECH</p>
+          <h1>Upgrade Your Tech. <span>Elevate Your Everyday.</span></h1>
+          <p>Discover quality gadgets and accessories designed to keep you connected, productive and ahead of the curve.</p>
+          <a href="#shop" class="btn btn-primary">Explore Products</a>
+        </div>
+        <div class="hero-art" aria-label="Technology gadgets illustration">
+          <span>🎧</span><span>📱</span><span>⌚</span><span>💻</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">OUR COLLECTION</p>
+        <h2>Featured Products</h2>
+        <p>Find useful accessories for your everyday tech needs.</p>
+      </div>
+
+      <div class="shop-tools">
+        <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+          <option value="Mobile Phone Accessories">Mobile Phone Accessories</option>
+          <option value="Audio Accessories">Audio Accessories</option>
+          <option value="Computer Accessories">Computer Accessories</option>
+          <option value="Power & Charging">Power & Charging</option>
+          <option value="Smart Gadgets">Smart Gadgets</option>
+        </select>
+        <select id="sortProducts" aria-label="Sort products">
+          <option value="default">Sort: Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="az">Name: A to Z</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>No products found. Try another search.</p>
+    </section>
+
+    <section class="section category-section" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">EXPLORE OUR RANGE</p>
+          <h2>Shop by Category</h2>
+        </div>
+        <div class="category-grid">
+          <a href="#shop" class="category-card" data-category="Mobile Phone Accessories"><span>📱</span><h3>Mobile Phone Accessories</h3></a>
+          <a href="#shop" class="category-card" data-category="Audio Accessories"><span>🎧</span><h3>Audio Accessories</h3></a>
+          <a href="#shop" class="category-card" data-category="Computer Accessories"><span>💻</span><h3>Computer Accessories</h3></a>
+          <a href="#shop" class="category-card" data-category="Power & Charging"><span>🔋</span><h3>Power & Charging</h3></a>
+          <a href="#shop" class="category-card" data-category="Smart Gadgets"><span>⌚</span><h3>Smart Gadgets</h3></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-section">
+      <div class="container promo-content">
+        <div>
+          <p class="eyebrow">TECH MADE SIMPLE</p>
+          <h2>Your Favourite Gadgets, All in One Place!</h2>
+          <p>Explore exciting accessories for your everyday technology needs.</p>
+        </div>
+        <a href="#shop" class="btn btn-light">Shop Now</a>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>Why Choose OluGadgetTech?</h2>
+        <p>At OluGadgetTech, we believe technology should make life better. That's why we bring together useful, stylish and affordable gadgets to keep you connected and productive.</p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><span>✨</span><h3>Quality Choices</h3><p>Explore practical gadgets selected for everyday use.</p></article>
+        <article class="benefit-card"><span>💜</span><h3>Customer Focus</h3><p>We aim to make your shopping experience simple and welcoming.</p></article>
+        <article class="benefit-card"><span>📦</span><h3>Convenient Shopping</h3><p>Browse our collection and find accessories in one place.</p></article>
+      </div>
+    </section>
+
+    <section class="section review-section">
+      <div class="container section-heading">
+        <p class="eyebrow">YOUR EXPERIENCE MATTERS</p>
+        <h2>Customer Reviews</h2>
+        <p>Customer feedback will be featured here as genuine reviews are received.</p>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-content">
+        <div>
+          <p class="eyebrow">STAY CONNECTED</p>
+          <h2>Get the Latest Updates</h2>
+          <p>Look out for product news and special offers from OluGadgetTech.</p>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary">Sign Up</button>
+        </form>
+        <p id="newsletterMessage" class="form-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo footer-logo">Olu<span>Gadget</span>Tech</a>
+        <p>Your everyday destination for useful gadgets and tech accessories.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About Us</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: Contact details coming soon</p>
+        <p>Email: Contact details coming soon</p>
+        <p>WhatsApp: Contact details coming soon</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> OluGadgetTech. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
